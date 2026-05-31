@@ -1,0 +1,105 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>نظام التحقق من الشهادات | Netriders</title>
+    <style>
+        body {
+            background-color: #121212;
+            color: #ffffff;
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            margin: 0;
+            padding: 0;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            justify-content: center;
+            min-height: 100vh;
+        }
+        .container {
+            width: 100%;
+            max-width: 500px;
+            background-color: #1a1a1a;
+            border-radius: 12px;
+            box-shadow: 0 8px 24px rgba(0,0,0,0.5);
+            padding: 30px;
+            text-align: center;
+            box-sizing: border-box;
+        }
+        .header-logo {
+            font-weight: bold;
+            font-size: 24px;
+            color: #ffffff;
+            margin-bottom: 20px;
+            border-bottom: 2px solid #e01b22;
+            padding-bottom: 10px;
+        }
+        .header-logo span {
+            color: #e01b22;
+        }
+        .certificate-preview {
+            width: 100%;
+            border-radius: 8px;
+            border: 2px solid #333;
+            margin-bottom: 25px;
+        }
+        .info-group {
+            margin-bottom: 20px;
+        }
+        .label {
+            font-size: 16px;
+            color: #aaaaaa;
+            margin-bottom: 5px;
+        }
+        .value {
+            font-size: 20px;
+            font-weight: bold;
+            color: #e01b22;
+            margin: 0;
+        }
+        .footer {
+            margin-top: 30px;
+            font-size: 12px;
+            color: #666;
+        }
+    </style>
+</head>
+<body>
+
+    <div class="container">
+        <!-- شعار محاكي -->
+        <div class="header-logo">NET<span>RIDERS</span></div>
+        
+        <!-- صورة توضيحية للشهادة -->
+        <div class="label">معاينة الشهادة الصادرة</div>
+        <img src="https://placehold.co/600x400/e01b22/ffffff?text=Certificate+of+Completion" alt="Certificate" class="certificate-preview">
+
+        <!-- البيانات الشخصية المطلبوبة -->
+        <div class="info-group">
+            <p class="label">اسم الخريج</p>
+            <p class="value">عبدالرحمن صلاح رمضان محمود</p>
+        </div>
+
+        <div class="info-group">
+            <p class="label">الرقم التعريفي (Verification ID)</p>
+            <p class="value" style="font-family: monospace; letter-spacing: 1px;">asr-99827dae0ae40f#</p>
+        </div>
+
+        <div class="info-group">
+            <p class="label">صادرة من</p>
+            <p class="value">Netriders Academy</p>
+        </div>
+
+        <div class="info-group">
+            <p class="label">تاريخ الإصدار</p>
+            <p class="value">مايو 31, 2026</p>
+        </div>
+
+        <div class="footer">
+            نظام التحقق الرقمي الآمن © 2026
+        </div>
+    </div>
+
+</body>
+</html>
